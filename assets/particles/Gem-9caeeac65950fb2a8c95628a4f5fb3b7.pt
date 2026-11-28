@@ -2,16 +2,16 @@ Untitled
 - Delay -
 active: false
 - Duration - 
-lowMin: 50.0
-lowMax: 100.0
+lowMin: 150.0
+lowMax: 150.0
 - Count - 
-min: 30
-max: 60
+min: 15
+max: 30
 - Emission - 
 lowMin: 0.0
 lowMax: 0.0
-highMin: 60.0
-highMax: 60.0
+highMin: 30.0
+highMax: 30.0
 relative: false
 scalingCount: 1
 scaling0: 1.0
@@ -20,8 +20,8 @@ timeline0: 0.0
 - Life - 
 lowMin: 0.0
 lowMax: 0.0
-highMin: 250.0
-highMax: 300.0
+highMin: 400.0
+highMax: 400.0
 relative: false
 scalingCount: 3
 scaling0: 1.0
@@ -64,8 +64,8 @@ timeline0: 0.0
 - X Scale - 
 lowMin: 0.0
 lowMax: 0.0
-highMin: 40.0
-highMax: 40.0
+highMin: 32.0
+highMax: 32.0
 relative: false
 scalingCount: 1
 scaling0: 1.0
@@ -75,9 +75,9 @@ timeline0: 0.0
 active: false
 - Velocity - 
 active: true
-lowMin: 10.0
-lowMax: 30.0
-highMin: 70.0
+lowMin: 0.0
+lowMax: 0.0
+highMin: 75.0
 highMax: 200.0
 relative: false
 scalingCount: 1
@@ -127,15 +127,15 @@ timelineCount: 1
 timeline0: 0.0
 - Tint - 
 colorsCount: 3
-colors0: 0.101960786
-colors1: 1.0
-colors2: 0.8980392
+colors0: 0.8
+colors1: 0.2
+colors2: 0.4
 timelineCount: 1
 timeline0: 0.0
 - Transparency - 
 lowMin: 0.0
 lowMax: 0.0
-highMin: 0.8
+highMin: 1.0
 highMax: 1.0
 relative: false
 scalingCount: 4
